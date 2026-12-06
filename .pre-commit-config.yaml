@@ -11,8 +11,10 @@ repos:
       - id: check-toml
         entry: python -m pre_commit_hooks.check_toml
       - id: check-added-large-files
-        exclude: ^04_crops_eda\.ipynb$
+        entry: python -m pre_commit_hooks.check_added_large_files
+        exclude: ^(?:04_crops_eda\.ipynb|notebooks/(?:05_detector_yolo|06_signature_stamp_comparison_last_2)\.ipynb|pairs/signature/(?:train|val|test)\.jsonl)$
       - id: check-merge-conflict
+        entry: python -m pre_commit_hooks.check_merge_conflict
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.6.9
@@ -20,3 +22,5 @@ repos:
       - id: ruff
         args: [--fix]
       - id: ruff-format
+        # Saved notebook cells and hash-bound modules must retain their bytes.
+        exclude: ^(?:notebooks/(?:05_detector_yolo|06_signature_stamp_comparison_last_2|07_joint_evaluation \(1\))\.ipynb|mlsd_training/(?:common|comparison|metrics|train)\.py|scripts/(?:hw3_signature_experiments|hw3_final_evaluation)\.py)$
