@@ -1,0 +1,12 @@
+{
+  "train": {
+    "epochs": 10, "imgsz": 1280, "batch": 2, "patience": 5,
+    "workers": 2, "seed": 20261201, "deterministic": true,
+    "amp": true, "cache": false, "save": true, "save_period": 1,
+    "optimizer": "AdamW", "lr0": 0.001,
+    "degrees": 0.0, "perspective": 0.0, "flipud": 0.0, "fliplr": 0.0,
+    "mosaic": 0.0, "mixup": 0.0, "translate": 0.0, "scale": 0.0,
+    "hsv_h": 0.0, "hsv_s": 0.0, "hsv_v": 0.0
+  },
+  "evaluation": {"imgsz": 1280, "batch": 2, "workers": 2, "plots": true, "rect": false}
+}

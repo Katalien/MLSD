@@ -10,3 +10,16 @@ select = ["E", "W", "F", "I", "B", "UP"]
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
+
+# Preserve source bytes recorded in experiment SHA256 bindings.
+[tool.ruff.lint.per-file-ignores]
+"mlsd_training/*.py" = ["E501"]
+"scripts/hw3_signature_experiments.py" = ["E501", "I001"]
+"scripts/hw3_final_evaluation.py" = ["E501", "I001", "E731"]
+"scripts/hw3_submission_runtime.py" = ["E501"]
+"scripts/hw3_resume_signature_experiments.py" = ["E501"]
+"scripts/plot_train_val_losses.py" = ["E501"]
+# Colab cells intentionally repeat imports and definitions across experiments.
+"notebooks/05_detector_yolo.ipynb" = ["E501", "I001", "F401", "E402", "F811", "B007"]
+"notebooks/06_signature_stamp_comparison_last_2.ipynb" = ["E501", "I001", "F401", "E402", "F811"]
+"notebooks/07_joint_evaluation (1).ipynb" = ["E501", "I001", "E401", "E402", "F811", "B007"]

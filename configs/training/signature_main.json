@@ -1,0 +1,7 @@
+{
+  "task": "signature", "backbone": "resnet50", "mode": "last_block",
+  "input_hw": [128, 256], "embedding_dim": 256, "margin": 0.2,
+  "epochs": 15, "batch_size": 16, "learning_rate": 0.0001,
+  "backbone_lr": 0.00001, "weight_decay": 0.0001, "patience": 5,
+  "seed": 20261201, "num_workers": 2, "risk_limit": 0.1
+}

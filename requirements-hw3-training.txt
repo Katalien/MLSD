@@ -1,0 +1,11 @@
+# In Colab retain its matched torch/torchvision CUDA installation when compatible.
+torch>=2.4,<3
+torchvision>=0.19,<1
+Pillow>=10,<14
+numpy>=1.26,<3
+matplotlib==3.10.0
+pandas==2.2.3
+transformers==4.57.6
+tokenizers==0.22.2
+ultralytics==8.4.225
+ipython>=8,<10
